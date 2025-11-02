@@ -1,0 +1,7 @@
+{
+  "name": "K-O AI",
+  "description": "An all-in-one application showcasing the power of generative AI. Features include a chat bot, grounded search, image generation, and text-to-speech capabilities, all wrapped in a sleek, modern interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
